@@ -1,0 +1,66 @@
+[
+  {
+    "id": 1,
+    "titulo": "The Matrix",
+    "ano": 1999,
+    "genero": "Ficção Científica",
+    "imagem": "https://picsum.photos/seed/matrix/300/400",
+    "sinopse": "Um programador descobre que o mundo em que vive é uma simulação e se junta a um grupo de rebeldes para enfrentar as máquinas que escravizam a humanidade."
+  },
+  {
+    "id": 2,
+    "titulo": "O Senhor dos Anéis: A Sociedade do Anel",
+    "ano": 2001,
+    "genero": "Fantasia",
+    "imagem": "https://picsum.photos/seed/lordoftherings/300/400",
+    "sinopse": "Um hobbit recebe a missão de destruir um anel mágico forjado pelo Senhor do Escuro, formando uma sociedade para protegê-lo em sua jornada pela Terra-média."
+  },
+  {
+    "id": 3,
+    "titulo": "Interestelar",
+    "ano": 2014,
+    "genero": "Ficção Científica",
+    "imagem": "https://picsum.photos/seed/interstellar/300/400",
+    "sinopse": "Com a Terra à beira do colapso, um grupo de exploradores atravessa um buraco de minhoca em busca de um novo lar para a humanidade."
+  },
+  {
+    "id": 4,
+    "titulo": "O Rei Leão",
+    "ano": 1994,
+    "genero": "Animação",
+    "imagem": "https://picsum.photos/seed/lionking/300/400",
+    "sinopse": "O jovem leão Simba precisa enfrentar o passado e o tio usurpador para assumir seu lugar como rei da savana."
+  },
+  {
+    "id": 5,
+    "titulo": "Pulp Fiction",
+    "ano": 1994,
+    "genero": "Crime",
+    "imagem": "https://picsum.photos/seed/pulpfiction/300/400",
+    "sinopse": "Várias histórias se cruzam em Los Angeles: pistoleiros, um boxeador fugitivo e um casal de assaltantes, num emaranhado de violência e diálogos afiados."
+  },
+  {
+    "id": 6,
+    "titulo": "A Origem",
+    "ano": 2010,
+    "genero": "Ficção Científica",
+    "imagem": "https://picsum.photos/seed/inception/300/400",
+    "sinopse": "Um especialista em roubar segredos dos sonhos recebe a missão inversa: plantar uma ideia na mente de um herdeiro, mergulhando em camadas de subconscious."
+  },
+  {
+    "id": 7,
+    "titulo": "Parasita",
+    "ano": 2019,
+    "genero": "Suspense",
+    "imagem": "https://picsum.photos/seed/parasite/300/400",
+    "sinopse": "Uma família pobre se infiltra aos poucos na vida de uma família rica, até que um segredo ameaça derrubar a frágil ordem que construíram."
+  },
+  {
+    "id": 8,
+    "titulo": "Cidade de Deus",
+    "ano": 2002,
+    "genero": "Drama",
+    "imagem": "https://picsum.photos/seed/cidadededeus/300/400",
+    "sinopse": "Na Cidade de Deus, um bairro do Rio de Janeiro, o fotógrafo Buscapé narra o crescimento do crime e o destino cruzado de quem tentou fugir dele."
+  }
+]
